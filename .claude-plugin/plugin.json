@@ -1,0 +1,13 @@
+{
+  "name": "aligned",
+  "version": "0.1.0",
+  "description": "Run /aligned in your project: a read-only local security check, plus a passive scan of your live site from alignedsafely.com. Fixes only after you approve them.",
+  "author": {
+    "name": "Aligned",
+    "url": "https://alignedsafely.com"
+  },
+  "homepage": "https://alignedsafely.com/claude",
+  "repository": "https://github.com/AlignedSI/aligned",
+  "license": "MIT",
+  "keywords": ["security", "secrets", "supabase", "rls", "nextjs", "headers", "scan"]
+}

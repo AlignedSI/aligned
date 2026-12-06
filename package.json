@@ -1,0 +1,10 @@
+{
+  "name": "aligned-skill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Aligned /aligned security-check skill for Claude Code",
+  "license": "MIT",
+  "repository": "github:AlignedSI/aligned",
+  "scripts": { "test": "node --test tests/*.test.mjs" },
+  "engines": { "node": ">=18" }
+}

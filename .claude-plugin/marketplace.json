@@ -1,0 +1,20 @@
+{
+  "name": "alignedsi",
+  "owner": {
+    "name": "Aligned",
+    "url": "https://alignedsafely.com"
+  },
+  "metadata": {
+    "description": "Aligned security skills for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "aligned",
+      "source": "./",
+      "description": "Run /aligned in your project: a read-only local security check, plus a passive scan of your live site from alignedsafely.com. Fixes only after you approve them.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "security"
+    }
+  ]
+}
