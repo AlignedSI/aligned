@@ -11,8 +11,8 @@
     {
       "name": "aligned",
       "source": "./",
-      "description": "Run /aligned in your project: a read-only local security check, plus a passive scan of your live site from alignedsafely.com. Fixes only after you approve them.",
-      "version": "0.1.0",
+      "description": "Run /aligned in your project: Claude reads your code for missing auth, injection, SSRF, XSS, weak Supabase rules, leaked keys and unsafe AI use, with file:line and a fix for each. Read-only until you approve fixes. Optional passive scan of your live site from alignedsafely.com.",
+      "version": "0.2.0",
       "license": "MIT",
       "category": "security"
     }

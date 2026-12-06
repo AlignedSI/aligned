@@ -696,7 +696,7 @@ findings.forEach((f, i) => { f.n = i + 1 })
 const counts = { critical: 0, high: 0, medium: 0, low: 0 }
 for (const f of findings) counts[f.severity]++
 const report = {
-  tool: 'aligned local-check', version: '0.1.0', root, readOnly: true, network: false,
+  tool: 'aligned local-check', version: '0.2.0', root, readOnly: true, network: false,
   git: isGit, scannedFiles: files.length, stack, counts, findings,
   liveUrlCandidates: urlCandidates.slice(0, 5),
   audit: { ...audit, hint: audit.ran ? undefined : audit.available.length ? 'Re-run with --audit to run: ' + audit.available.join(', ') + ' (these contact the package registry; no source code is sent).' : 'No supported lockfile + auditor found.' },

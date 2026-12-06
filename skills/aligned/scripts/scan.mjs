@@ -9,7 +9,7 @@
 // Output: one JSON object on stdout. Exit code 0 on a result, 1 on any error.
 // ALIGNED_API_BASE may point to http://127.0.0.1:<port> for local development of the service. Any other host is ignored.
 
-const VERSION = '0.1.0'
+const VERSION = '0.2.0'
 const API = 'https://alignedsafely.com'
 const BLOCKED_HOSTS = ['bunkerstructure.com']
 const SITE_ORIGIN = 'https://alignedsafely.com'

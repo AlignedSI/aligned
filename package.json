@@ -1,10 +1,25 @@
 {
   "name": "aligned-skill",
-  "version": "0.1.0",
-  "private": true,
-  "description": "Aligned /aligned security-check skill for Claude Code",
+  "version": "0.2.0",
+  "private": false,
+  "description": "Aligned: /aligned full security audit skill for Claude Code",
   "license": "MIT",
   "repository": "github:AlignedSI/aligned",
-  "scripts": { "test": "node --test tests/*.test.mjs" },
-  "engines": { "node": ">=18" }
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "module",
+  "bin": {
+    "aligned-skill": "bin/install.mjs"
+  },
+  "files": [
+    "bin",
+    "skills",
+    ".claude-plugin",
+    "README.md",
+    "LICENSE"
+  ]
 }
