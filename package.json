@@ -13,10 +13,10 @@
   },
   "type": "module",
   "bin": {
-    "aligned-skill": "bin/install.mjs"
+    "aligned-skill": "installer/install.mjs"
   },
   "files": [
-    "bin",
+    "installer",
     "skills",
     ".claude-plugin",
     "README.md",

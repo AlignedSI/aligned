@@ -5,7 +5,7 @@ import os from 'node:os'
 import path from 'node:path'
 import { execFileSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
-import { install, uninstall, targetDir, SOURCE } from '../bin/install.mjs'
+import { install, uninstall, targetDir, SOURCE } from '../installer/install.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const tmp = (p) => fs.mkdtempSync(path.join(os.tmpdir(), p))
@@ -47,13 +47,13 @@ test('uninstall removes only the Aligned skill', () => {
 
 test('the CLI entry prints the command to type', () => {
   const home = tmp('al-home-')
-  const out = execFileSync('node', [path.join(root, 'bin/install.mjs')], { env: { PATH: process.env.PATH, HOME: home }, encoding: 'utf8' })
+  const out = execFileSync('node', [path.join(root, 'installer/install.mjs')], { env: { PATH: process.env.PATH, HOME: home }, encoding: 'utf8' })
   assert.match(out, /\/aligned\s+full security audit/)
   assert.match(out, /\/aligned quick/)
   assert.ok(fs.existsSync(path.join(home, '.claude/skills/aligned/SKILL.md')))
   const project = tmp('al-proj-')
-  execFileSync('node', [path.join(root, 'bin/install.mjs'), '--project'], { cwd: project, env: { PATH: process.env.PATH, HOME: home }, encoding: 'utf8' })
+  execFileSync('node', [path.join(root, 'installer/install.mjs'), '--project'], { cwd: project, env: { PATH: process.env.PATH, HOME: home }, encoding: 'utf8' })
   assert.ok(fs.existsSync(path.join(project, '.claude/skills/aligned/SKILL.md')))
-  const un = execFileSync('node', [path.join(root, 'bin/install.mjs'), '--uninstall'], { env: { PATH: process.env.PATH, HOME: home }, encoding: 'utf8' })
+  const un = execFileSync('node', [path.join(root, 'installer/install.mjs'), '--uninstall'], { env: { PATH: process.env.PATH, HOME: home }, encoding: 'utf8' })
   assert.match(un, /Removed/)
 })

@@ -103,10 +103,10 @@ test('audit-map.mjs is read-only and offline', () => {
 })
 
 test('the installer only copies the skill folder and never uses the network', () => {
-  const src = read('bin/install.mjs')
+  const src = read('installer/install.mjs')
   assert.doesNotMatch(src, /\bfetch\s*\(|node:https?|node:net|node:dgram|node:dns|XMLHttpRequest|WebSocket/)
   assert.match(src, /\.claude/)
-  assert.equal(JSON.parse(read('package.json')).bin['aligned-skill'], 'bin/install.mjs')
+  assert.equal(JSON.parse(read('package.json')).bin['aligned-skill'], 'installer/install.mjs')
 })
 
 test('local-check.mjs is read-only and offline', () => {
@@ -142,4 +142,8 @@ test('README documents the install command, modes, privacy and the pen-test cave
   assert.match(r, /not a penetration test/)
   assert.match(r, /\/aligned:aligned/)
   assert.doesNotMatch(r, /bunkerstructure/)
+})
+
+test('no bin/ folder at the plugin root (Claude Code would put it on PATH; claude.ai refuses it)', () => {
+  assert.ok(!fs.existsSync(path.join(root, 'bin')))
 })

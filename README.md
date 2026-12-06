@@ -16,7 +16,7 @@ Type `/aligned` in your project. Claude maps your stack, then **reads your code*
 npx -y github:AlignedSI/aligned
 ```
 
-It copies one folder to `~/.claude/skills/aligned` and prints what to type next. Use `--project` to install for the current project only (`./.claude/skills/aligned`), `--uninstall` to remove it. Open Claude Code and type `/aligned`. It never touches the network and never touches anything but that folder (`bin/install.mjs` is under 100 lines; read it first if you like).
+It copies one folder to `~/.claude/skills/aligned` and prints what to type next. Use `--project` to install for the current project only (`./.claude/skills/aligned`), `--uninstall` to remove it. Open Claude Code and type `/aligned`. It never touches the network and never touches anything but that folder (`installer/install.mjs` is under 100 lines; read it first if you like).
 
 **Or as a Claude Code plugin** (update later with `claude plugin update aligned@alignedsi`):
 

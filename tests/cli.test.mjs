@@ -11,7 +11,7 @@ import { spawn, execFileSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 import { startMock, userTexts } from './helpers/mock-anthropic.mjs'
 import { build } from './make-sample.mjs'
-import { install } from '../bin/install.mjs'
+import { install } from '../installer/install.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 function findClaude() {
